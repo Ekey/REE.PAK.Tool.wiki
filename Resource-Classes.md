@@ -188,6 +188,7 @@
 | slqg | via.sound.SoundStreamingLQGResource
 | spck | via.simplewwise.PackageResource
 | spf | via.speedtree.SpeedTreeForestResource
+| spmdl | via.spine.SpineResource
 | spmt | via.landscape.SplineMeshTypeResource
 | spt | via.speedtree.SpeedTreeResource
 | sss | via.render.SSSProfileResource
