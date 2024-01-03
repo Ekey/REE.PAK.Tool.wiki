@@ -28,6 +28,7 @@
 | areamap | via.areamap.AreaMapResource
 | areaquery | via.areamap.AreaQueryResource
 | arexprgraph | via.audiorender.AudioRenderExprGraphResource
+| arig | via.motion.AnimationRigResource
 | asrc | via.audiorender.SourceResource
 | auto | via.autoplay.AutoPlayResource
 | bcf | via.browser.BrowserConfig
