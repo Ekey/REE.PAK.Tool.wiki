@@ -1,4 +1,4 @@
-| Platform   | Description   |
+| Path   | Description   |
 |---      |---    |
 | natives/android | Android
 | natives/ios | iOS
