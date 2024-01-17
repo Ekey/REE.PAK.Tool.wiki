@@ -10,7 +10,7 @@
 | natives/ps5 | PlayStation 5
 | natives/sol | ???
 | natives/stadia | Google Stadia
-| natives/stm | Steam (Windows)
+| natives/stm | Steam
 | natives/ubt | ???
 | natives/uwp | Universal Windows Platform
 | natives/wgm | ???
