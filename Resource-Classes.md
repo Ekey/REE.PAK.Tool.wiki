@@ -221,6 +221,7 @@
 | uvar | via.userdata.UserVariablesResource
 | uvs | via.uvsequence.UVSequenceResource
 | vehicle | via.dynamics.VehicleResource
+| vmap | via.render.MeshVertexMappingResource
 | vsdf | via.render.VfxShaderResource
 | vsrc | via.audiorender.VibrationSourceResource
 | vtxa | via.render.VertexAttributeResource
