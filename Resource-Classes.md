@@ -225,6 +225,7 @@
 | vehicle | via.dynamics.VehicleResource
 | vmap | via.render.MeshVertexMappingResource
 | vsdf | via.render.VfxShaderResource
+| vsdflist | via.effect.VfxShaderListResource
 | vsrc | via.audiorender.VibrationSourceResource
 | vtxa | via.render.VertexAttributeResource
 | wcb | via.wwise.ContainableResource
