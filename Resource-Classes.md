@@ -40,6 +40,7 @@
 | cdef | via.physics.CollisionDefinitionResource
 | cfil | via.physics.CollisionFilterResource
 | chain | via.motion.ChainResource
+| chain2 | via.motion.Chain2Resource
 | chainwnd | via.motion.ChainWindResource
 | chf | via.physics.CollisionHeightFieldResource
 | clip | via.timeline.ClipResource
