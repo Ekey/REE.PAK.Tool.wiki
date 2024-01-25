@@ -106,6 +106,7 @@
 | ikspinecg | via.motion.IkSpineConformGroundResource
 | iktrain | via.motion.IkTrainResource
 | iktrain2 | via.motion.IkTrain2Resource
+| ikwagon | via.motion.IkWagonResource
 | jcns | via.motion.JointConstraintsResource
 | jmap | via.motion.JointMapResource
 | jntexprgraph | via.motion.JointExprGraphResource
