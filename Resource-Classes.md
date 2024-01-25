@@ -44,6 +44,7 @@
 | chf | via.physics.CollisionHeightFieldResource
 | clip | via.timeline.ClipResource
 | clo | via.havok.ClothResource
+| cloth2| via.dynamics.Cloth2Resource
 | clsm | via.physics.CollisionSkinningMeshResource
 | cmat | via.physics.CollisionMaterialResource
 | cset | via.physics.ColliderSetResource
