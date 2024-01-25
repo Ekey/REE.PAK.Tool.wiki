@@ -45,6 +45,7 @@
 | clip | via.timeline.ClipResource
 | clo | via.havok.ClothResource
 | cloth2| via.dynamics.Cloth2Resource
+| clrp | via.dynamics.ClothResetPoseResource
 | clsm | via.physics.CollisionSkinningMeshResource
 | cmat | via.physics.CollisionMaterialResource
 | cset | via.physics.ColliderSetResource
