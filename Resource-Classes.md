@@ -53,6 +53,7 @@
 | dblc | via.render.DepthBlockerResource
 | def | via.dynamics.DefinitionResource
 | dlg | via.gui.DialogueResource
+| dlgcf | via.gui.DialogueConfigResource
 | dlglist | via.gui.DialogueListResource
 | dlgtml | via.timeline.DialogueTimelineResource
 | dlgtmllist | via.timeline.DialogueTimelineListResource
