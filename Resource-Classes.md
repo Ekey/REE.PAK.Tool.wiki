@@ -63,6 +63,7 @@
 | efx | via.effect.EffectResource
 | emesh | via.render.EditableMeshResource
 | exprgraph | via.userdata.exprgraph.UserExprGraphResource
+| fextdata | via.fighter.FighterExtendDataResource
 | fbik | via.motion.FullBodyIKRigResource
 | fbxskel | via.motion.FbxSkeletonResource
 | fchar | via.fighter.FighterCharacterResource
