@@ -76,6 +76,7 @@
 | fslt | via.gui.FontSlotResource
 | fsm | via.fsm.FsmResource
 | fsmv2 | via.behaviortree.FSMv2TreeResource
+| fsubchar | via.fighter.FighterSubCharacterResource
 | fxct | via.effect.EffectCollisionResource
 | gcf | via.gui.GUIConfigResource
 | gclo | via.dynamics.GpuClothResource
