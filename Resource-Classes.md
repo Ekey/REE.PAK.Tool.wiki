@@ -99,6 +99,7 @@
 | htex | via.collisionlib.HeightTextureResource
 | ies | via.render.IESLightResource
 | ift | via.gui.IconFontResource
+| ik3dpath | via.motion.Ik3dPathResource
 | ikbodyrig | via.motion.IkBodyRigResource
 | ikdamage | via.motion.IkDamageActionResource
 | ikhd | via.motion.IkHand2Resource
