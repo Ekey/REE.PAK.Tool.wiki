@@ -123,6 +123,7 @@
 | lmap | via.render.LightmapResource
 | lod | via.render.LodResource
 | lprb | via.render.LightProbesResource
+| maba | via.motion.MotionAnalyzerBankResource
 | mame | via.mame.MameRomDataResource
 | mameac | via.mame.MameRomImageArcadeResource
 | mcambank | via.motion.MotionCameraBankResource
