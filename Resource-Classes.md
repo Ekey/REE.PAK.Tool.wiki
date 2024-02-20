@@ -49,6 +49,7 @@
 | clrp | via.dynamics.ClothResetPoseResource
 | clsm | via.physics.CollisionSkinningMeshResource
 | cmat | via.physics.CollisionMaterialResource
+| coco | via.physics.CompositeCollisionResource
 | cset | via.physics.ColliderSetResource
 | dblc | via.render.DepthBlockerResource
 | def | via.dynamics.DefinitionResource
