@@ -10,6 +10,7 @@
 | aeir | via.audiorender.I3DL2ReverbResource
 | aelp | via.audiorender.LowPassFilterResource
 | aemc | via.audiorender.MTCompressorResource
+| aemd | via.audiorender.MultiChannelDelayResource
 | aeme | via.audiorender.MTEqualizerResource
 | aeml | via.audiorender.MTLimitterResource
 | aepp | via.audiorender.PicolaPitchShiftResource
